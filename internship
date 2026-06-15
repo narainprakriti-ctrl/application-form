@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternConnect - Internship Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>InternConnect</h1>
+    </header>
+
+    <main>
+        <form method="post" action="#">
+            
+            <fieldset>
+                <legend><u>Personal Information</u></legend>
+                
+                <p>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="fullname">
+                </p>
+                
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="user_email">
+                </p>
+                
+                <p>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="user_phone">
+                </p>
+                
+                <p>
+                    <label for="start-date">Preferred Start Date:</label>
+                    <input type="date" id="start-date" name="start_date">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend><u>Internship Preferences</u></legend>
+                
+                <p>
+                    <label><u>Desired Role:</u></label><br>
+                    <input type="radio" id="role-frontend" name="role" value="frontend">
+                    <label for="role-frontend">Frontend Developer</label><br>
+                    
+                    <input type="radio" id="role-backend" name="role" value="backend">
+                    <label for="role-backend">Backend Developer</label><br>
+                    
+                    <input type="radio" id="role-uiux" name="role" value="uiux">
+                    <label for="role-uiux">UI/UX Designer</label>
+                </p>
+                
+                <p>
+                    <label for="experience"><u>Skill Level (0 = Beginner, 10 = Expert):</u></label><br>
+                    <input type="range" id="experience" name="skill_level" min="0" max="10" value="5">
+                </p>
+                
+                <p>
+                    <label for="location"><u>Preferred Office Location:</u></label>
+                    <input type="text" id="location" name="office_location" list="locations-list" placeholder="Select or type...">
+                    <datalist id="locations-list">
+                        <option value="Delhi">
+                        <option value="Hyderabad">
+                        <option value="Rajasthan">
+                        <option value="Lucknow">
+                        <option value="Bangalore">
+                    </datalist>
+                </p>
+                
+                <p>
+                    <label for="cover-letter"><u>Why do you want to join us?</u></label><br>
+                    <textarea id="cover-letter" name="reasons" rows="4" cols="50" placeholder="Tell us about yourself..."></textarea>
+                </p>
+            </fieldset>
+
+            <p>
+                <button type="submit">Submit Application</button>
+            </p>
+
+        </form>
+    </main>
+
+</body>
+</html>

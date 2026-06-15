@@ -1,0 +1,62 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 16px;
+    background-color: #f0f4f8;
+    color: #333333;
+    margin-top: 0;
+   }
+header h1 {
+    color: #1a365d;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: #236fd8;
+    padding-top:10%;
+}
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e0;
+    padding-top: 10%;
+}
+fieldset {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #cbd5e0;
+}
+legend {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2b6cb0;
+}
+label {
+    font-size: 14px;
+    color: #4a5568; 
+    font-weight: 600;
+}
+#name {
+    background-color: #fffaf0; 
+    font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+textarea {
+    width: 90%;
+    margin-top: 5px;
+    font-size: 14px;
+}
+button {
+    background-color: #2b6cb0; 
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+button:hover {
+    background-color: #1a365d;
+}
